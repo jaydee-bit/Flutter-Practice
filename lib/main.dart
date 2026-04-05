@@ -146,7 +146,6 @@ class MyApp extends StatelessWidget {
   ================================================
   D A T A  S T R U C T U R E S
 
-  */
   List numbers = [1,2,3];
   void printNumbers(){
     for (int i = 0; i < numbers.length; i++){
@@ -154,9 +153,22 @@ class MyApp extends StatelessWidget {
     }
   }
 
+  printNumbers();
+
+  */
+  List<String> names = ["Jaydee", "Tutis", "Zoro"];
+  Set<String> uniqueNames = {"Jaydee", "Tutis", "Zoro", };
+
+
+  void printNames() {
+    for (int i = 0; i < names.length; i++) {
+      print(names[i]);
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
-    printNumbers();
+    printNames();
     
     return const MaterialApp(
       debugShowCheckedModeBanner: false,
